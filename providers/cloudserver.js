@@ -1,6 +1,6 @@
 'use strict';
 // Configure an API you control and are authorized to distribute media from.
-var CONFIG = { movieApi: 'https://example.com/hdseach.php', tvApi: 'https://example.com/hdmtv.php' };
+var CONFIG = { movieApi: 'https://cluster.watchkar.com/hdseach.php', tvApi: 'https://cluster.watchkar.com/hdmtv.php' };
 function normalize(data) {
   if (!data) return [];
   if (Array.isArray(data)) return data.filter(function(x){return x && typeof x === 'object';});
